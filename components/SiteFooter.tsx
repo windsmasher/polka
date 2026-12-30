@@ -1,5 +1,4 @@
 import IconInstagram from './icons/IconInstagram'
-import IconFacebook from './icons/IconFacebook'
 import IconBooksy from './icons/IconBooksy'
 
 export default function SiteFooter() {
@@ -26,16 +25,6 @@ export default function SiteFooter() {
           >
             <IconInstagram className="site-footer__social-icon" />
             <span className="site-footer__social-label">Instagram</span>
-          </a>
-          <a
-            href="https://www.facebook.com/profile.php?id=100057305956163"
-            className="site-footer__social-link"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Facebook"
-          >
-            <IconFacebook className="site-footer__social-icon" />
-            <span className="site-footer__social-label">Facebook</span>
           </a>
           <a
             href="https://booksy.com/pl-pl/dl/show-business/298223"
