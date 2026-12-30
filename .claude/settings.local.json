@@ -6,7 +6,8 @@
       "Bash(sips -s format jpeg salon2.heic --out salon2.jpeg)",
       "Bash(npm run *)",
       "Bash(curl -s http://localhost:3000)",
-      "Bash(open *)"
+      "Bash(open *)",
+      "WebFetch(domain:www.salonpolka.pl)"
     ]
   }
 }

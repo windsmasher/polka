@@ -429,29 +429,9 @@ body {
 }
 
 .salon-home__intro-row {
-  display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(14rem, 20rem);
-  gap: clamp(1.75rem, 5vw, 3rem);
-  align-items: start;
   width: 100%;
   border-top: 1px solid rgba(139, 115, 85, 0.18);
   padding-top: clamp(1.75rem, 4vw, 2.5rem);
-}
-
-@media (max-width: 42rem) {
-  .salon-home__intro-row {
-    grid-template-columns: 1fr;
-    gap: 2rem;
-  }
-
-  .salon-home__portrait {
-    max-width: 18rem;
-    justify-self: center;
-  }
-}
-
-.salon-home__intro-column {
-  min-width: 0;
 }
 
 .salon-home__intro {
@@ -469,30 +449,13 @@ body {
   color: var(--color-text);
 }
 
-.salon-home__portrait {
-  margin: 0;
-  padding: 0;
-  width: 100%;
-}
-
-.salon-home__portrait-img {
-  width: 100%;
-  height: auto;
-  display: block;
-  border-radius: 0.25rem;
-  box-shadow: 0 0.35rem 1.75rem rgba(26, 26, 26, 0.12);
-}
-
-.salon-home__portrait-caption {
+.salon-home__signature {
   display: flex;
   flex-direction: column;
   gap: 0.2rem;
-  margin-top: 1rem;
-  text-align: center;
-  padding: 0 0.25rem;
 }
 
-.salon-home__portrait-name {
+.salon-home__signature-name {
   font-family: var(--font-display), Georgia, 'Times New Roman', serif;
   font-size: 1.25rem;
   font-weight: 600;
@@ -500,7 +463,7 @@ body {
   letter-spacing: 0.02em;
 }
 
-.salon-home__portrait-role {
+.salon-home__signature-role {
   font-size: 0.9375rem;
   line-height: 1.45;
   color: var(--color-accent);
@@ -513,6 +476,10 @@ body {
 
 .salon-home__intro p:last-child {
   margin-bottom: 0;
+}
+
+.salon-home__intro .salon-home__signature {
+  margin-top: 1.5rem;
 }
 
 .salon-home__gallery-section {
@@ -883,37 +850,5 @@ body {
   .page-article__back-link:hover {
     color: var(--color-accent);
     border-color: var(--color-accent-light);
-  }
-}
-
-/* About-me page: intro section with portrait photo */
-.page-article--with-photo {
-  max-width: 58rem;
-}
-
-.page-article__photo-block {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 2rem;
-  margin-bottom: 2.5rem;
-}
-
-.page-article__photo-block-text {
-  min-width: 0;
-}
-
-.page-article__main-photo {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 8px;
-  box-shadow: 0 8px 40px rgba(139, 115, 85, 0.16);
-}
-
-@media (min-width: 40rem) {
-  .page-article__photo-block {
-    grid-template-columns: 1fr minmax(0, 280px);
-    gap: 3.5rem;
-    align-items: start;
   }
 }

@@ -39,41 +39,28 @@ export default function Home() {
       </div>
 
       <div className="salon-home__intro-row">
-        <div className="salon-home__intro-column">
-          <h2 className="salon-home__section-title reveal">Moje podejście</h2>
-          <div className="salon-home__intro reveal reveal--delay-1">
-            <p>
-              Polka to mały salon, w którym <strong>zdrowie włosów i skóry głowy</strong> jest priorytetem.
-            </p>
-            <p>
-              Po <strong>ponad 20 latach</strong> w zawodzie fryzjera zrobiłam szkolenie trychologiczne —
-              żeby rozumieć problemy głębiej, nie tylko je maskować.
-            </p>
-            <p>
-              Pracuję bez pośpiechu — z czasem na rozmowę i na to, co naprawdę potrzebne.
-            </p>
-            <p>
-              Zapraszam.
-            </p>
-          </div>
-        </div>
-
-        <figure className="salon-home__portrait reveal reveal--delay-2">
-          <img
-            src="/best-hero.webp"
-            alt="Justyna — trycholog i fryzjerka w salonie Polka w Gliwicach"
-            width={4284}
-            height={5712}
-            decoding="async"
-            className="salon-home__portrait-img"
-          />
-          <figcaption className="salon-home__portrait-caption">
-            <span className="salon-home__portrait-name">Justyna</span>
-            <span className="salon-home__portrait-role">
+        <h2 className="salon-home__section-title reveal">Moje podejście</h2>
+        <div className="salon-home__intro reveal reveal--delay-1">
+          <p>
+            Polka to mały salon, w którym <strong>zdrowie włosów i skóry głowy</strong> jest priorytetem.
+          </p>
+          <p>
+            Po <strong>ponad 20 latach</strong> w zawodzie fryzjera zrobiłam szkolenie trychologiczne —
+            żeby rozumieć problemy głębiej, nie tylko je maskować.
+          </p>
+          <p>
+            Pracuję bez pośpiechu — z czasem na rozmowę i na to, co naprawdę potrzebne.
+          </p>
+          <p>
+            Zapraszam.
+          </p>
+          <p className="salon-home__signature">
+            <span className="salon-home__signature-name">Justyna</span>
+            <span className="salon-home__signature-role">
               Fryzjer z podejściem trychologicznym
             </span>
-          </figcaption>
-        </figure>
+          </p>
+        </div>
       </div>
 
       <div className="salon-home__gallery-section">
